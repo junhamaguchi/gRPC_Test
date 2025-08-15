@@ -1,0 +1,3 @@
+obj\Release\net8.0\Protos/Data.cs \
+obj\Release\net8.0\Protos/DataGrpc.cs: C:/Users/jhama/.nuget/packages/grpc.tools/2.72.0/build/native/include/google/protobuf/empty.proto\
+ Protos/data.proto

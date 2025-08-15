@@ -1,0 +1,16 @@
+F:\prog\gRPC\CSharp\bin\Debug\net8.0\gRpcClient.exe
+F:\prog\gRPC\CSharp\bin\Debug\net8.0\gRpcClient.deps.json
+F:\prog\gRPC\CSharp\bin\Debug\net8.0\gRpcClient.runtimeconfig.json
+F:\prog\gRPC\CSharp\bin\Debug\net8.0\gRpcClient.dll
+F:\prog\gRPC\CSharp\bin\Debug\net8.0\gRpcClient.pdb
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.csproj.AssemblyReference.cache
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.GeneratedMSBuildEditorConfig.editorconfig
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.AssemblyInfoInputs.cache
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.AssemblyInfo.cs
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.csproj.CoreCompileInputs.cache
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.csproj.Up2Date
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.dll
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\refint\gRpcClient.dll
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.pdb
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\gRpcClient.genruntimeconfig.cache
+F:\prog\gRPC\CSharp\gRpcClient\obj\Debug\net8.0\ref\gRpcClient.dll

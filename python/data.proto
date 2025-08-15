@@ -1,0 +1,38 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "GrpcData";
+
+import "google/protobuf/empty.proto";
+
+service DataTable {
+	rpc GetData (google.protobuf.Empty) returns (stream Datas);
+	rpc SetData (Request) returns (Result);
+}
+
+message StationTbl{
+	int32 no = 1;
+	string name = 2;
+	bool presense = 3;
+	bool instruct = 4;
+}
+
+enum OperationType {
+	ADD = 0;
+	REMOVE = 1;
+	UPDATE = 2;
+}
+
+message Request {
+	OperationType type = 1;
+	int32 no = 2;
+	StationTbl Data = 3;
+}
+
+message Datas {
+	repeated StationTbl Data = 1;
+}
+
+message Result{
+	bool success = 1;
+	int32 no = 2;
+}
